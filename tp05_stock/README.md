@@ -1,0 +1,2 @@
+ j'ai utiser :sorted renvoie une nouvelle liste trie et sort modifie la list elle meme
+oui  La docstring l'indique explicitement : Modifie stock en place… Renvoie True si la vente a eu lieu, False sinon.
